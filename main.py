@@ -14,6 +14,7 @@ from apis.menu.TransferSettings import TransferButton
 from apis.menu.UndoCommands import UndoCommands
 from apis.menu.Update import UpdateApp
 from apis.pages.pagesLayer import PagesLayer
+from apis.snippets.pruneRecords import pruneRecords
 from apis.snippets.snippetsLayer import SnippetsLayer
 from config import config
 from datetime import datetime
@@ -36,6 +37,7 @@ class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
 
+        pruneRecords()
         self.config = config
         self.widgets = {"connection": {}, "personal": {}, "tabs": {}, "cues": [], "faders": [], "routing": {}, "windows": {}}
         self.osc = {

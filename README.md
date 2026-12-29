@@ -148,6 +148,8 @@ This is a dictionary containing commands to be fired on reset call, where the ke
 
 Data directory contains files that are created and used by this program. The directory has the following types of files:
 
+Saved setting records are named `YYYYMMDD_<channel>_<person>.osc`. On startup, records older than 90 days are pruned when a newer record exists for the same channel and person; the newest record for each channel/person pair is always kept.
+
 *Note that for both file formats, the first line is a header line used by the program.*
 
 ### osc
